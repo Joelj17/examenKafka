@@ -16,7 +16,7 @@ public class EarthQuakeService {
     }
     public String obtenerEarthQuakes() {
         var earthquakes = earthQuakeClient.obtener();
-        logger.info(earthquakes);
+        //logger.info(earthquakes);
         kafkaProducer.send(earthquakes);
         return earthquakes;
     }

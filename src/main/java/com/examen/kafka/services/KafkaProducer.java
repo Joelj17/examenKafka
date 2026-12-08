@@ -20,14 +20,14 @@ public class KafkaProducer {
         return kafkaTemplate.send(TOPIC, mensaje).whenComplete((resultado, excepcion) -> {
 
             if (excepcion != null) {
-                logger.error("Error al enviar el evento PrincipalReceived al ", excepcion);
+                logger.error("Error al registrar datos ", excepcion);
             } else {
-                logger.info("Evento PrincipalReceived enviado correctamente: topic={}, partition={}, offset={}, key={}, evento={}",
+                logger.info("Datos enviados correctamente: topic={}, partition={}, offset={}, key={}, evento={}",
                         resultado.getRecordMetadata().topic(),
                         resultado.getRecordMetadata().partition(),
                         resultado.getRecordMetadata().offset(),
                         resultado.getProducerRecord().key(),
-                        mensaje);
+                       mensaje);
             }
         });
     }

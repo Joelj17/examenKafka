@@ -1,4 +1,4 @@
-package com.examen.kafka.clients;
+package com.examen.kafka.infraestructure;
 
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
