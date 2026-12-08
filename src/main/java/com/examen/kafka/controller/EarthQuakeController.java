@@ -16,9 +16,8 @@ public class EarthQuakeController {
     public EarthQuakeController(EarthQuakeService earthQuakeService) {
         this.earthQuakeService = earthQuakeService;
     }
-    @GetMapping("")
+    @GetMapping("registrar")
     public ResponseEntity<String> find() {
-        //return ResponseEntity.of(seguimientoService.findById(principalId));
         return ResponseEntity.of(
                 Optional.ofNullable(earthQuakeService.obtenerEarthQuakes())
         );

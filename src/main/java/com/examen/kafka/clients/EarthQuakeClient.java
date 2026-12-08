@@ -13,7 +13,7 @@ public class EarthQuakeClient {
         this.restClient = restClient;
     }
 
-    public String obtenerEarthquake() {
+    public String obtener() {
         return restClient.get()
                 .uri("earthquakes/feed/v1.0/summary/all_hour.geojson")
                 .retrieve()
