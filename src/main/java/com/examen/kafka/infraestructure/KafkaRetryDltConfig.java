@@ -29,7 +29,7 @@ import java.util.Map;
 public class KafkaRetryDltConfig {
 
     private static final String BOOTSTRAP_SERVERS = "localhost:9092";
-    private static final String GROUP_ID = "seguimiento-service-group";
+    private static final String GROUP_ID = "earthquake-service-group";
 
     @Bean
     public ProducerFactory<String, String> dltProducerFactory() {
